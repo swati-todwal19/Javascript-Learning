@@ -1,0 +1,61 @@
+/* style tag to connect html with css. */
+/* .box{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin: 5px;
+    text-align: center;
+    background-color: aquamarine;
+}
+
+h1{
+    color: blue;
+    text-decoration: line-through;
+    background-color: yellow;
+}
+
+body{
+    background-color: pink;
+}
+
+button{
+    background-color: blue;
+    color: white;
+}
+
+#myDiv {
+    height: 100px;
+    width: 100px;
+    background-color: dodgerblue;
+    color: white;
+    border: 1px solid black;
+}
+
+
+ */
+
+ div{
+    height: 200px;
+    width: 100px;
+    background-color: dodgerblue;
+    color: white;
+    border: 1px solid black;
+ }
+
+ .dark{
+    background-color: black;
+    color: white;
+ }
+
+ .light{
+    background-color: white;
+    color: black;
+ }
+
+ .content{
+    color: red;
+ }
+  
+ .newClass{
+    background-color: green;
+ }
